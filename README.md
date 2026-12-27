@@ -62,3 +62,4 @@ Set up a volume header backup on day one and store it somewhere separate from th
 VeraCrypt is a trademark of its respective owner. Veracrypt Pro Silent is an independent Windows utility and is not affiliated with or endorsed by the VeraCrypt project. Behavior and available options depend on the installed build.
 
 <!-- m:85a0cc6699 -->
+
